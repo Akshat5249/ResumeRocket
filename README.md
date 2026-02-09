@@ -176,14 +176,3 @@ The app will show a clear error message if keys are not configured.
 - Rate limiting (`5` scans) is **per Streamlit session** (not global) and stored in `st.session_state`.
 
 ---
-
-## Screenshots (suggested for your repo)
-
-Add screenshots like:
-
-- `screenshots/01-ats-scanner.png`
-- `screenshots/02-github-analyzer.png`
-- `screenshots/03-ai-rewrite.png`
-
-And reference them in the README once captured.
-
